@@ -54,7 +54,7 @@ function Home() {
         <Container>
           <Row className="align-items-center justify-content-center text-center">
             <Col xs={12} md={10} lg={8}>
-              <h1 className="display-4 fw-bold mb-3">Handcrafted Pottery</h1>
+              <h1 className="display-4 fw-bold mb-3">Pottery that feels homemade.</h1>
               <p className="lead mb-4 text-muted">
                 Each piece tells a story. crafted with passion, fired with precision, 
                 and made to bring warmth to your home.
